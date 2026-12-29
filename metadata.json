@@ -1,0 +1,6 @@
+{
+  "name": "Harshit OS — Windows Portfolio",
+  "description": "An interactive Windows-inspired desktop operating system portfolio with GSAP and Framer Motion animations, File Explorer, projects, achievements, settings, terminal, notepad, and playable mini-games.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
